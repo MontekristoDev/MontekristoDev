@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0B1220"/><stop offset="1" stop-color="#142B43"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#94A3B8" stroke-opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="310" rx="18" fill="url(#background)"/>
+  <rect x="740" width="460" height="310" rx="18" fill="url(#grid)"/>
+  <path d="M60 66v176" stroke="#FF9900" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="84" y="121" font-size="57" font-weight="700" fill="#FFFFFF">Walter José</text>
+    <text x="84" y="184" font-size="57" font-weight="700" fill="#FFFFFF">Pineda Centeno</text>
+    <text x="87" y="233" font-size="30" font-weight="600" fill="#00C8FF">AWS Cloud Architecture &amp; Engineering</text>
+  </g>
+  <g fill="none" stroke="#00C8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M857 166a26 26 0 0 1-2-52 44 44 0 0 1 82-10 32 32 0 1 1 20 62z"/>
+    <path d="M881 166v39h-58m97-39v62m38-62v39h60"/>
+    <circle cx="818" cy="205" r="5" fill="#0B1220"/><circle cx="920" cy="234" r="5" stroke="#FF9900"/><circle cx="1024" cy="205" r="5" fill="#0B1220"/>
+  </g>
+  <path d="M1032 109h92m-62 20h62M772 257h94m124 0h134" stroke="#94A3B8" stroke-opacity=".55" stroke-width="2"/>
+</svg>
