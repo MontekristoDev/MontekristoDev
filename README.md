@@ -1,37 +1,39 @@
-![Walter José Pineda Centeno — AWS Cloud Architecture & Engineering](assets/banner.svg)
+![Walter José Pineda Centeno — professional profile banner](assets/banner.svg)
 
 # Walter José Pineda Centeno
 
-**AWS Cloud Architecture & Engineering**
+**AWS Solutions Architecture · Big Data Consulting · Biomedical & CT Engineering**
 
-I share practical notes on AWS architecture and cloud operations, focusing on how to provision, monitor, and troubleshoot Amazon EC2 and how to think through access with AWS Identity and Access Management (IAM).
+I bring more than 15 years of experience supporting clinical environments, diagnostic imaging systems, and healthcare IT infrastructure. My work spans biomedical field service, AWS cloud architecture, and Big Data consulting, with a focus on reliable operations and healthcare technology modernization.
 
-## Professional profile
+## Biomedical and healthcare technology
 
-My background spans biomedical engineering, diagnostic imaging, and healthcare IT. I have spent more than 15 years supporting clinical environments, including deploying and troubleshooting Philips CT systems. I bring that service and reliability perspective to AWS cloud architecture, data infrastructure, and healthcare technology modernization.
+- Deploy, service, and troubleshoot Philips CT systems ranging from 6- to 128-slice configurations.
+- Support diagnostic imaging equipment, contrast injectors, vital-sign monitors, and integrated biomedical systems.
+- Bring a field-service perspective to technical training, customer support, and modernization of clinical infrastructure.
 
-## Cloud architecture focus
+## AWS solutions architecture and cloud operations
 
-- **Compute and operations:** Amazon EC2 and Amazon CloudWatch.
-- **Networking and access:** Amazon VPC and AWS IAM.
+- **Compute and monitoring:** Amazon EC2 and Amazon CloudWatch.
+- **Networking and identity:** Amazon VPC and AWS IAM.
 - **Storage and data:** Amazon S3, Amazon RDS, and AWS Storage Gateway.
 - **Serverless:** AWS Lambda.
 
-## Professional certifications
+My cloud focus includes workload reliability, access control, data protection, and migration practices aligned with the AWS Well-Architected Framework.
 
-My [LinkedIn profile](https://www.linkedin.com/in/walter-jose-pineda-centeno-136a23129/) lists an AWS Solutions Architect certification.
+## Big Data and analytics consulting
 
-## AWS learning and technical writing
+I apply data analysis to healthcare equipment, service operations, and digital infrastructure improvement. This work connects clinical systems and operational data with the decisions teams make about reliability and modernization.
 
-- [Amazon EC2 provisioning, monitoring, and troubleshooting](https://es.linkedin.com/posts/walter-jose-pineda-centeno-136a23129_centremonos-basicamente-en-aprovisionar-activity-7533053052103241728-Xpgt) covers instance setup, network access, storage, and the reasoning behind configuration choices.
-- [Learning AWS architecture through compute and IAM](https://es.linkedin.com/posts/walter-jose-pineda-centeno-136a23129_vamos-a-ir-progresivamente-y-de-manera-practica-activity-7532891251973484544-mH1c) introduces compute use cases, access control, load balancing, and scaling concepts.
+## Certifications and professional development
 
-The articles are written in Spanish.
+My [LinkedIn profile](https://www.linkedin.com/in/walter-jose-pineda-centeno-136a23129/) lists AWS Solutions Architect and Big Data Consultant credentials.
 
-## Open-source learning resources
+## Technical writing and open-source learning
 
-- [aws-emulator](https://github.com/MontekristoDev/aws-emulator) is a fork of an open-source tool for emulating AWS APIs locally.
-- [floci](https://github.com/MontekristoDev/floci) is a fork of an open-source AWS service emulator for local development.
+- [Amazon EC2 provisioning, monitoring, and troubleshooting](https://es.linkedin.com/posts/walter-jose-pineda-centeno-136a23129_centremonos-basicamente-en-aprovisionar-activity-7533053052103241728-Xpgt)
+- [Learning AWS architecture through compute and IAM](https://es.linkedin.com/posts/walter-jose-pineda-centeno-136a23129_vamos-a-ir-progresivamente-y-de-manera-practica-activity-7532891251973484544-mH1c)
+- [aws-emulator](https://github.com/MontekristoDev/aws-emulator) and [floci](https://github.com/MontekristoDev/floci), upstream forks for local AWS learning.
 
 ## Connect
 
