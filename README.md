@@ -1,8 +1,25 @@
+![Walter José Pineda Centeno — AWS Cloud Architecture & Engineering](assets/banner.svg)
+
 # Walter José Pineda Centeno
 
 **AWS Cloud Architecture & Engineering**
 
 I share practical notes on AWS architecture and cloud operations, focusing on how to provision, monitor, and troubleshoot Amazon EC2 and how to think through access with AWS Identity and Access Management (IAM).
+
+## Professional profile
+
+My background spans biomedical engineering, diagnostic imaging, and healthcare IT. I have spent more than 15 years supporting clinical environments, including deploying and troubleshooting Philips CT systems. I bring that service and reliability perspective to AWS cloud architecture, data infrastructure, and healthcare technology modernization.
+
+## Cloud architecture focus
+
+- **Compute and operations:** Amazon EC2 and Amazon CloudWatch.
+- **Networking and access:** Amazon VPC and AWS IAM.
+- **Storage and data:** Amazon S3, Amazon RDS, and AWS Storage Gateway.
+- **Serverless:** AWS Lambda.
+
+## Professional certifications
+
+My [LinkedIn profile](https://www.linkedin.com/in/walter-jose-pineda-centeno-136a23129/) lists an AWS Solutions Architect certification.
 
 ## AWS learning and technical writing
 
